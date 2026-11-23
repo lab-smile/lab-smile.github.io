@@ -15,6 +15,21 @@
       "dates": "March 16-20, 2027"
    },
    {
+      "title": "Paleoinspired Vision: From Exploring Colour Vision Evolution to Inspiring Camera Design",
+      "type": "Conference",
+      "authors": "Yijie Lu, Zhimin Zong, Junjie Zhang, Shenghan Su, Zeyun Zhao, Ziteng Cui, Yan Pu, Jing Lu, Daisuke Kojima, Lin Gu, <b>Ruogu Fang</b>",
+      "citation": "NeurIPS 2026. Accepted for publication.",
+      "publication_year": "2026",
+      "image_src": "img/pubs/arxiv.png",
+      "label_class": "primary",
+      "external_links": {
+         "arxiv": "https://arxiv.org/abs/2412.19439",
+         "github": "https://github.com/lab-smile/PaleVision",
+         "huggingface": "https://huggingface.co/smilelab/PaleVision"
+      },
+      "data_year": "2026"
+   },
+   {
       "title": "Characterizing Age-Conditioned Affective Reasoning in Vision-Language Models",
       "type": "Preprint",
       "authors": "Shahriyar Zaman Ridoy, Azmine Toushik Wasi, Lin Gu, <u><b>Ruogu Fang</b></u>",
