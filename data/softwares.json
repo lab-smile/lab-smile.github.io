@@ -2,6 +2,23 @@
     {
         "year": "2026",
         "type": "Code",
+        "title": "Panelo-vision",
+        "description": "PaleVision project code and pretrained models.",
+        "citation": null,
+        "links": [
+            {
+                "type": "github",
+                "url": "https://github.com/lab-smile/PaleVision"
+            },
+            {
+                "type": "huggingface",
+                "url": "https://huggingface.co/smilelab/PaleVision"
+            }
+        ]
+    },
+    {
+        "year": "2026",
+        "type": "Code",
         "title": "REVEAL++",
         "description": "Vision-language retinal modeling that aligns fundus images with clinical risk narratives using differentiable phenotypic grouping for Alzheimer's disease risk prediction.",
         "citation": "Ethan Meidinger, Seowung Leem, Zeyun Zhao, and Ruogu Fang. \"REVEAL++: Differentiable Phenotypic Grouping for Vision–Language Retinal Modeling of Alzheimer’s Disease Risk\" In MICCAI, 2026",
