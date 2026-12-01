@@ -1,5 +1,18 @@
 [
    {
+      "title": "AffectDelta: Beyond Emotion Labels for Image Editing",
+      "type": "Conference",
+      "authors": "Xingzu Zhan, Lin Gu, <b>Ruogu Fang</b>",
+      "citation": "AAAI Conference on Artificial Intelligence (AAAI 2027). Accepted for publication.",
+      "publication_year": "2027",
+      "image_src": "img/pubs/AAAI.jpg",
+      "label_class": "primary",
+      "external_links": {
+         "arxiv": "https://arxiv.org/abs/2609.02616"
+      },
+      "data_year": "2027"
+   },
+   {
       "title": "An Agentic Multimodal Digital Care Team for Dementia Diagnosis",
       "type": "Conference",
       "authors": "Qinglin Gou, Zeyun Zhao, Xuguang Ai, <b>Ruogu Fang</b>, Jiang Bian, Yu Huang",
