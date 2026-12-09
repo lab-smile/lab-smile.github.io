@@ -49,6 +49,6 @@
   }
 
   updateStat('publications', PUBLICATIONS_DATA, publications => publications.length);
-  // A student listed at more than one level is counted once.
+  // A mentee listed in more than one group is counted once.
   updateStat('students', STUDENTS_DATA, levels => new Set(Object.values(levels).flat()).size);
 })();
