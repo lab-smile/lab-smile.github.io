@@ -18,6 +18,7 @@ add the prefix they need.
 | `grants.json` | `js/research-dynamic.js`, `legacy/js/content.js` | `year`, `title_html`, `details_html`, `links[]`, optional `image` / `image_alt` |
 | `projects.json` | `js/research-dynamic.js`, `legacy/js/content.js` | `title_html`, `image`, `image_alt`, `details_html`, `links[]` |
 | `gallery.json` | `js/gallery.js`, `legacy/js/content.js` | `image`, `full_image`, `alt`, `caption_html` |
+| `students.json` | `js/home-stats.js` (homepage count; a name listed at two levels counts once, so spell it the same way) | `phd[]`, `ms[]`, `undergraduate[]` of names |
 
 `*_html` fields hold inline HTML and are inserted verbatim — keep the markup
 minimal and well-formed.

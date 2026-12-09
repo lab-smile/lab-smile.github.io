@@ -5,9 +5,10 @@
   'use strict';
 
   const PUBLICATIONS_DATA = 'data/publications.json';
+  const STUDENTS_DATA = 'data/students.json';
 
-  function animatePublicationCount(count) {
-    const elements = document.querySelectorAll('[data-stat="publications"]');
+  function animateCount(stat, count) {
+    const elements = document.querySelectorAll(`[data-stat="${stat}"]`);
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     elements.forEach(element => {
@@ -32,21 +33,22 @@
     });
   }
 
-  async function updateHomepageStats() {
-    const publicationsStat = document.querySelector('[data-stat="publications"]');
-    if (!publicationsStat) return;
+  async function updateStat(stat, url, countEntries) {
+    if (!document.querySelector(`[data-stat="${stat}"]`)) return;
 
     try {
-      const publicationsResponse = await fetch(PUBLICATIONS_DATA, { cache: 'no-store' });
-      if (!publicationsResponse.ok) throw new Error('Publication data could not be loaded');
-      const publications = await publicationsResponse.json();
+      const response = await fetch(url, { cache: 'no-store' });
+      if (!response.ok) throw new Error(`${url} could not be loaded`);
+      const count = countEntries(await response.json());
 
-      if (Array.isArray(publications)) animatePublicationCount(publications.length);
+      if (count > 0) animateCount(stat, count);
     } catch (error) {
       // Keep the server-rendered fallback values if the data files are unavailable.
       console.warn('Could not update homepage stats:', error);
     }
   }
 
-  updateHomepageStats();
+  updateStat('publications', PUBLICATIONS_DATA, publications => publications.length);
+  // A student listed at more than one level is counted once.
+  updateStat('students', STUDENTS_DATA, levels => new Set(Object.values(levels).flat()).size);
 })();
