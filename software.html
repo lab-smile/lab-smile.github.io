@@ -60,40 +60,42 @@
          SMILE Lab
        </div>
        <h1 id="page-title">Software</h1>
-       <p class="page-header-subtitle">Open-source code, tools, and datasets from <span id="software-count">0</span> projects developed at the SMILE Lab.</p>
+       <p class="page-header-subtitle">Open-source code, tools, and datasets from <span id="software-count">29</span> projects developed at the SMILE Lab.</p>
        <div class="page-header-accent"></div>
    </div>
    <div class="page-header-bottom"></div>
  </section>
 
  <!-- Filter Bar -->
- <section class="sticky top-0 z-20 bg-white border-b border-stone-200 shadow-sm" aria-label="Software filters">
- <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
- <div class="flex flex-col sm:flex-row gap-3 items-start sm:items-center">
- <div class="flex flex-wrap gap-3 flex-1">
- <label for="filter-type" class="sr-only">Filter by type</label>
- <select id="filter-type" aria-label="Filter by type" class="px-3 py-2 border border-stone-300 rounded-lg bg-white text-sm focus:outline-none focus:ring-2 focus:ring-uf-blue">
- <option value="">All Types</option>
- </select>
- </div>
- <div class="flex items-center gap-3">
- <span id="result-count" class="text-sm text-stone-500 whitespace-nowrap" aria-live="polite"></span>
- <button id="clear-filters" class="text-sm text-uf-blue hover:underline font-medium whitespace-nowrap">Clear</button>
- </div>
- </div>
+ <section class="sw-filters lg:sticky z-20" aria-label="Software filters">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col lg:flex-row gap-3 lg:items-center">
+   <div class="sw-search flex-1">
+     <label for="software-search" class="sr-only">Search software</label>
+     <svg class="sw-search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/></svg>
+     <input id="software-search" type="search" placeholder="Search by name, topic, or description" autocomplete="off" class="sw-input" />
+   </div>
+   <div class="flex flex-wrap items-center gap-3">
+     <div id="filter-type" class="sw-segment" role="group" aria-label="Filter by type">
+       <button type="button" data-type="" aria-pressed="true">All</button>
+     </div>
+     <label for="filter-topic" class="sr-only">Filter by topic</label>
+     <select id="filter-topic" class="sw-input sw-select">
+       <option value="">All topics</option>
+     </select>
+     <span id="result-count" class="text-sm text-stone-600 whitespace-nowrap tabular-nums" aria-live="polite"></span>
+     <button id="clear-filters" type="button" class="sw-clear" hidden>Clear filters</button>
+   </div>
  </div>
  </section>
 
- <!-- Software Cards -->
- <section class="py-8" aria-label="Software list">
+ <!-- Software index -->
+ <section class="py-10 lg:py-14" aria-label="Software list">
  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
- <div id="software-loading" class="text-center py-12">
- <div class="spinner mx-auto" role="status" aria-label="Loading software">
- <span class="sr-only">Loading software...</span>
- </div>
- <p class="mt-3 text-sm text-stone-500">Loading software...</p>
- </div>
- <div id="software-list" aria-live="polite"></div>
+   <div id="software-loading" class="sw-skeleton" role="status" aria-label="Loading software">
+     <span class="sr-only">Loading software</span>
+     <div></div><div></div><div></div><div></div>
+   </div>
+   <div id="software-list"></div>
  </div>
  </section>
  </main>

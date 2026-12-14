@@ -3,6 +3,7 @@
         "year": "2026",
         "type": "Code",
         "title": "Panelo-vision",
+        "topics": ["Retinal Imaging", "Pretrained Models", "Deep Learning"],
         "description": "PaleVision project code and pretrained models.",
         "citation": null,
         "links": [
@@ -20,6 +21,7 @@
         "year": "2026",
         "type": "Code",
         "title": "REVEAL++",
+        "topics": ["Retinal Imaging", "Alzheimer's Disease", "Vision-Language Models", "Deep Learning"],
         "description": "Vision-language retinal modeling that aligns fundus images with clinical risk narratives using differentiable phenotypic grouping for Alzheimer's disease risk prediction.",
         "citation": "Ethan Meidinger, Seowung Leem, Zeyun Zhao, and Ruogu Fang. \"REVEAL++: Differentiable Phenotypic Grouping for Vision–Language Retinal Modeling of Alzheimer’s Disease Risk\" In MICCAI, 2026",
         "links": [
@@ -33,6 +35,7 @@
         "year": "2026",
         "type": "Code",
         "title": "Brain-AI-101",
+        "topics": ["Neuroscience", "Education", "Artificial Intelligence"],
         "description": "Interactive neuroscience and AI learning platform that turns neurons, networks, filters, and feedback into guided web experiences.",
         "citation": null,
         "links": [
@@ -46,6 +49,7 @@
         "year": "2026",
         "type": "Code",
         "title": "DeepRetinaADRisk",
+        "topics": ["Retinal Imaging", "Alzheimer's Disease", "Risk Prediction", "Deep Learning"],
         "description": "Prediction of Alzheimer's disease risk factors from retinal images via deep learning.",
         "citation": "Seowung Leem, Yunchao Yang, Adam J. Woods, and Ruogu Fang. \"Prediction of Alzheimer's disease risk factors from retinal images via deep learning: Development and validation of biologically relevant morphological associations in the UK Biobank\" In Journal of Alzheimer's Disease, June 16, 2026. DOI: 10.1177/13872877261457650",
         "links": [
@@ -59,6 +63,7 @@
         "year": "2026",
         "type": "Code",
         "title": "tDCS J-map Outcome Prediction",
+        "topics": ["Neuromodulation", "tDCS", "Outcome Prediction", "Machine Learning"],
         "description": "Machine-learning pipeline for predicting tDCS response from MNI-registered current-density direction maps.",
         "citation": null,
         "links": [
@@ -72,6 +77,7 @@
         "year": "2026",
         "type": "Code",
         "title": "CROWN",
+        "topics": ["MRI", "Brain Segmentation", "Neuromodulation", "tDCS"],
         "description": "Web platform for whole-head MRI segmentation and transcranial electrical stimulation modeling.",
         "citation": "Chintan K. Acharya, Dev Rakesh Patel, Skylar E. Stolte, Aprinda Indahlastari, and Ruogu Fang. \"Comprehensive Reconstruction Of Whole-head Neuromodulation (CROWN): A Browser-Based Platform for Automated 11-Tissue MRI Segmentation and Individualized tDCS Current Density Modeling\" In NYC Neuromodulation Conference, July 31-August 2, 2026, New York, NY, USA",
         "links": [
@@ -97,6 +103,7 @@
         "year": "2026",
         "type": "Code",
         "title": "Affective Batch Annotation",
+        "topics": ["Annotation", "Affective Computing", "Large Language Models", "Multimodal AI"],
         "description": "Batch-based affective image annotation tools for multimodal and LLM-based valence-arousal evaluation.",
         "citation": null,
         "links": [
@@ -110,6 +117,7 @@
         "year": "2025",
         "type": "Code",
         "title": "DOMINO CLI",
+        "topics": ["Medical Imaging", "NIfTI", "Model Calibration", "Command Line Tools"],
         "description": "Standalone CLI for processing NIfTI files with DOMINO and DOMINO++ models.",
         "citation": "Skylar Stolte, Kyle Volle, Aprinda Indahlastari, Alejandro Albizu, Adam Woods, Kevin Brink, Matthew Hale, and Ruogu Fang. \"DOMINO: Domain-aware loss for deep learning calibration\" In Software Impacts, Feb 2023. Skylar Stolte, Kyle Volle, Aprinda Indahlastari, Alejandro Albizu, Adam Woods, Kevin Brink, Matthew Hale, and Ruogu Fang. \"DOMINO++: Domain-aware Loss Regularization for Deep Learning Generalizability\" In MICCAI, 2023",
         "links": [
@@ -123,6 +131,7 @@
         "year": "2025",
         "type": "Code",
         "title": "GRACE CLI",
+        "topics": ["MRI", "Brain Segmentation", "NIfTI", "Command Line Tools"],
         "description": "Standalone CLI for processing NIfTI files with the GRACE whole-head segmentation model.",
         "citation": "Stolte, Skylar E. and Indahlastari, Aprinda and Chen, Jason and Albizu, Alejandro and Dunn, Ayden and Pederson, Samantha and See, Kyle B. and Woods, Adam J. and Fang, Ruogu. \"Precise and Rapid Whole-Head Segmentation from Magnetic Resonance Images of Older Adults using Deep Learning\" Imaging NeuroScience, March 2024",
         "links": [
@@ -136,6 +145,7 @@
         "year": "2025",
         "type": "Code",
         "title": "Less Is More",
+        "topics": ["Alcohol Sensing", "Signal Processing", "Wearable Sensors", "Estimation"],
         "description": "Real-time transdermal alcohol content artifact rejection and calibrated blood alcohol concentration estimation pipeline.",
         "citation": null,
         "links": [
@@ -149,6 +159,7 @@
         "year": "2025",
         "type": "Code",
         "title": "TRACE",
+        "topics": ["Biomedical Literature", "Large Language Models", "Natural Language Processing", "Ancestry"],
         "description": "Python tool for extracting ancestry-related information from biomedical literature using language models, regular expressions, and Cellosaurus metadata.",
         "citation": "Alison M. Veintimilla, Chintan K. Acharya, Connie J. Mulligan, Ruogu Fang, and Erika Moore. \"TRACE: applying AI language models to extract ancestry information from curated biomedical literature\" In Frontiers in Digital Health, September 2025",
         "links": [
@@ -162,6 +173,7 @@
         "year": "2024",
         "type": "Code",
         "title": "DeepDynaForecast",
+        "topics": ["Epidemiology", "Graph Learning", "Forecasting", "Deep Learning"],
         "description": "Phylogenetic-informed graph deep learning algorithm for forecasting epidemic transmission dynamics.",
         "citation": "Chaoyue Sun, Ruogu Fang, Marco Salemi, Mattia Prosperi, and Brittany Rife Magalis. \"DeepDynaForecast: Phylogenetic-informed graph deep learning for epidemic transmission dynamic prediction\" In PLOS Computational Biology, 2024",
         "links": [
@@ -176,6 +188,7 @@
         "year": "2024",
         "type": "Code",
         "title": "BrainSegFounder",
+        "topics": ["Brain Imaging", "Foundation Models", "Neuroimaging", "Deep Learning"],
         "description": "This repository provides the official implementation of BrainFounder Stage 1 and 2 Pretraining and Fine-tuning methods presented in the paper: BrainFounder: Towards Brain Foundation Models for Neuroimage Analysis",
         "citation": "Joseph Cox, Peng Liu, Skylar E. Stolte, Yunchao Yang, Kang Liu, Kyle B. See, Huiwen Ju, and Ruogu Fang. \"BrainFounder: Towards Brain Foundation Models for Neuroimage Analysis\" In Medical Image Analysis, October 2024",
         "links": [
@@ -189,6 +202,7 @@
         "year": "2024",
         "type": "Code",
         "title": "tDCS-DT",
+        "topics": ["Neuromodulation", "tDCS", "MRI", "Digital Twins"],
         "description": "This repository provides the official implementation of training and evaluation of the model as described in the following paper: Towards tDCS Digital Twins using Deep Learning-based Direct Estimation of Personalized Electrical Field Maps from T1-Weighted MRI",
         "citation": "Skylar E. Stolte, Aprinda Indahlastari, Alejandro Albizu, Adam J. Woods, and Ruogu Fang \"Towards tDCS Digital Twins using Deep Learning-based Direct Estimation of Personalized Electrical Field Maps from T1-Weighted MRI\" In MICCAI 2024",
         "links": [
@@ -202,7 +216,8 @@
         "year": "2024",
         "type": "Code",
         "title": "LAVA: Granular Neuron-Level Explainable AI for Alzheimer's Disease Assessment from Fundus Images",
-        "description": "CodeLAVA is an XAI framework that aims to exploit neuron-level explanation as auxiliary information during learning process to make a high-resolution AD continuum prediction.",
+        "topics": ["Retinal Imaging", "Alzheimer's Disease", "Explainable AI", "Deep Learning"],
+        "description": "LAVA is an XAI framework that aims to exploit neuron-level explanation as auxiliary information during learning process to make a high-resolution AD continuum prediction.",
         "citation": "Nooshin Yousefzadeh, Charlie Tran, Adolfo Ramirez-Zamora, Jinghua Chen, Ruogu Fang, My T. Thai. \"LAVA: Granular Neuron-Level Explainable AI for Alzheimer's Disease Assessment from Fundus Images\" In Nature Scientific Reports, April 2024.",
         "links": [
             {
@@ -215,6 +230,7 @@
         "year": "2024",
         "type": "Code",
         "title": "GRACE",
+        "topics": ["MRI", "Brain Segmentation", "Medical Imaging", "Deep Learning"],
         "description": "This repository provides the official implementation of GRACE: General, Rapid, And Comprehensive whole-hEad tissue segmentation",
         "citation": "Stolte, Skylar E. and Indahlastari, Aprinda and Chen, Jason and Albizu, Alejandro and Dunn, Ayden and Pederson, Samantha and See, Kyle B. and Woods, Adam J. and Fang, Ruogu. \"Precise and Rapid Whole-Head Segmentation from Magnetic Resonance Images of Older Adults using Deep Learning\" Imaging NeuroScience, March 2024",
         "links": [
@@ -228,7 +244,8 @@
         "year": "2024",
         "type": "Code",
         "title": "RetinaPD",
-        "description": "CodeThe purpose of this project is for the binary classification of Parkinson's Disease from UK Biobank Fundus Imaging.",
+        "topics": ["Retinal Imaging", "Parkinson's Disease", "Disease Classification", "Deep Learning"],
+        "description": "The purpose of this project is for the binary classification of Parkinson's Disease from UK Biobank Fundus Imaging.",
         "citation": "Charlie Tran, Kai Shen, Kang Liu, Akshay Ashok, Adolfo Ramirez-Zamora Jinghua Chen, Yulin Li, Ruogu Fang. \"Deep Learning Predicts Prevalent and Incident Parkinson\u2019s Disease From UK Biobank Fundus Imaging\" In Nature Scientific Reports, 2024.",
         "links": [
             {
@@ -241,7 +258,8 @@
         "year": "2023",
         "type": "Code",
         "title": "DOMINO++: Domain-aware Loss Regularization for Deep Learning Generalizability",
-        "description": "Code in this work, we propose DOMINO++, a dual-guidance and dynamic domain-aware loss regularization focused on OOD generalizability.",
+        "topics": ["Medical Imaging", "Domain Adaptation", "Generalizability", "Deep Learning"],
+        "description": "In this work, we propose DOMINO++, a dual-guidance and dynamic domain-aware loss regularization focused on OOD generalizability.",
         "citation": "Skylar E. Stolte, Kyle Volle, Aprinda Indahlastari, Alejandro Albizu, Adam J. Woods, Kevin Brink, Matthew Hale, and Ruogu Fang. \"DOMINO++: Domain-aware Loss Regularization for Deep Learning Generalizability\" In MICCAI, 2023",
         "links": [
             {
@@ -254,7 +272,8 @@
         "year": "2022",
         "type": "Code",
         "title": "DOMINO: Domain-aware Model Calibration in Medical Image Segmentation",
-        "description": "CodeDOMINO is an open-source package for domain-aware model calibration that leverages the semantic confusability and hierarchical similarity between class labels in multi-class classification/segmentation to improve model calibration while not sacrificing or even improving model accuracy.",
+        "topics": ["Medical Imaging", "Model Calibration", "Image Segmentation", "Domain Adaptation"],
+        "description": "DOMINO is an open-source package for domain-aware model calibration that leverages the semantic confusability and hierarchical similarity between class labels in multi-class classification/segmentation to improve model calibration while not sacrificing or even improving model accuracy.",
         "citation": "Stolte, Skylar E., Kyle Volle, Aprinda Indahlastari, Alejandro Albizu, Adam J. Woods, Kevin Brink, Matthew Hale, and Ruogu Fang. \"DOMINO: Domain-Aware Model Calibration in Medical Image Segmentation.\" In International Conference on Medical Image Computing and Computer-Assisted Intervention, pp. 454-463. Springer, Cham, 2022.",
         "links": [
             {
@@ -271,7 +290,8 @@
         "year": "2022",
         "type": "Code",
         "title": "EEGAILab",
-        "description": "CodeToolbox for analyzing and visualizing dipole sources from resting electroencephalography data.",
+        "topics": ["EEG", "Neuroscience", "Signal Processing", "Brain Imaging"],
+        "description": "Toolbox for analyzing and visualizing dipole sources from resting electroencephalography data.",
         "citation": null,
         "links": [
             {
@@ -284,7 +304,8 @@
         "year": "2019",
         "type": "Code",
         "title": "CADA",
-        "description": "CodeMulti-scale Collaborative Adversarial Domain Adaptation for Unsupervised Optic Disc and Cup Segmentation",
+        "topics": ["Retinal Imaging", "Image Segmentation", "Domain Adaptation", "Deep Learning"],
+        "description": "Multi-scale Collaborative Adversarial Domain Adaptation for Unsupervised Optic Disc and Cup Segmentation",
         "citation": null,
         "links": [
             {
@@ -297,7 +318,8 @@
         "year": "2019",
         "type": "Code",
         "title": "Domain Shift",
-        "description": "CodeAdversarial Discriminative Adaptation and Ensembling Collaborative Learning for Domain Shift in Unsupervised Optic Disc and Cup Segmentation",
+        "topics": ["Retinal Imaging", "Image Segmentation", "Domain Adaptation", "Deep Learning"],
+        "description": "Adversarial Discriminative Adaptation and Ensembling Collaborative Learning for Domain Shift in Unsupervised Optic Disc and Cup Segmentation",
         "citation": null,
         "links": [
             {
@@ -310,7 +332,8 @@
         "year": "2019",
         "type": "Code",
         "title": "EvoNet",
-        "description": "CodeDeep evolutionary networks with expedited genetic algorithms for medical image denoising",
+        "topics": ["Medical Imaging", "Image Denoising", "Evolutionary Algorithms", "Deep Learning"],
+        "description": "Deep evolutionary networks with expedited genetic algorithms for medical image denoising",
         "citation": null,
         "links": [
             {
@@ -323,7 +346,8 @@
         "year": "2016",
         "type": "Code",
         "title": "CT Perfusion Toolbox",
-        "description": "CodeToolbox for CT perfusion image processing and computation, including image loading, preprocessing, reconstruction, quantification, and example code.",
+        "topics": ["CT Perfusion", "Medical Imaging", "Image Processing", "Quantification"],
+        "description": "Toolbox for CT perfusion image processing and computation, including image loading, preprocessing, reconstruction, quantification, and example code.",
         "citation": null,
         "links": [
             {
@@ -336,7 +360,8 @@
         "year": "2015",
         "type": "Code",
         "title": "Tensor Total Variation",
-        "description": "CodeToolbox for Tensor Total Variation quantfication of CT perfusion parameters in low-dose CT perfusion.",
+        "topics": ["CT Perfusion", "Medical Imaging", "Image Processing", "Low-Dose Imaging"],
+        "description": "Toolbox for Tensor Total Variation quantfication of CT perfusion parameters in low-dose CT perfusion.",
         "citation": null,
         "links": [
             {
@@ -349,7 +374,8 @@
         "year": "2014",
         "type": "Code",
         "title": "Sparse High-Dose Induced Patlak Model for Permeability",
-        "description": "CodeSparse high-dose induced Patlak model for Permeability quantification in low-dose CT perfusion.",
+        "topics": ["CT Perfusion", "Medical Imaging", "Permeability", "Low-Dose Imaging"],
+        "description": "Sparse high-dose induced Patlak model for Permeability quantification in low-dose CT perfusion.",
         "citation": null,
         "links": [
             {
@@ -362,7 +388,8 @@
         "year": "2013",
         "type": "Code",
         "title": "Sparse Perfusion Deconvolution Toolbox",
-        "description": "CodeSparse perfusion deconvolution toolbox using dictionary learning and sparse coding for low-dose CT perfusion parameters quantification.",
+        "topics": ["CT Perfusion", "Medical Imaging", "Image Processing", "Sparse Coding"],
+        "description": "Sparse perfusion deconvolution toolbox using dictionary learning and sparse coding for low-dose CT perfusion parameters quantification.",
         "citation": null,
         "links": [
             {
@@ -375,7 +402,8 @@
         "year": "2013",
         "type": "Data",
         "title": "Kinship Classification Dataset",
-        "description": "DataFamily101 Dataset: first large-scale dataset of families across several generations. It contains 101 different family with distinct family names, including 206 nuclear families, 607 individuals, with 14,816 images.",
+        "topics": ["Dataset", "Kinship", "Computer Vision", "Image Classification"],
+        "description": "Family101 Dataset: first large-scale dataset of families across several generations. It contains 101 different family with distinct family names, including 206 nuclear families, 607 individuals, with 14,816 images.",
         "citation": null,
         "links": []
     },
@@ -383,7 +411,8 @@
         "year": "2013",
         "type": "Data",
         "title": "Kinship Verification Dataset",
-        "description": "DataCornell Kinship Verification Dataset (143 pairs of parents and children)",
+        "topics": ["Dataset", "Kinship", "Computer Vision", "Image Verification"],
+        "description": "Cornell Kinship Verification Dataset (143 pairs of parents and children)",
         "citation": null,
         "links": []
     }
